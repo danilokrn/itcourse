@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="100" viewBox="0 0 180 100">
+  <g fill="none" fill-rule="evenodd">
+    <path d="M22 50l18-18" stroke="#000" stroke-width="6" stroke-linecap="round"/>
+    <path d="M22 50l18 18" stroke="#000" stroke-width="6" stroke-linecap="round"/>
+    <path d="M86 50l-18-18" stroke="#000" stroke-width="6" stroke-linecap="round"/>
+    <path d="M86 50l-18 18" stroke="#000" stroke-width="6" stroke-linecap="round"/>
+    <path d="M56 34c3 5 5 7 10 10-5 3-7 5-10 10-3-5-5-7-10-10 5-3 7-5 10-10z" fill="#000"/>
+    <text x="96" y="58" font-family="Inter, Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#000">ITcourses</text>
+  </g>
+</svg>
